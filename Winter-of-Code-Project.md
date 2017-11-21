@@ -17,7 +17,7 @@ Create a small application, dont worry about design, only focus on the work it m
 ##### Documenation
 
 First document all the codes. Add appropriate description for each problem in the repo. Resolve Pep8 issues in the code.
-Upload suitable resources for Python newbies including references on books, video tutorials. Finally make the repo work with TravisCI (details will be told later about this).
+Upload suitable resources for Python newbies including references on books, video tutorials. Work on making the website more detailed (you will see an config.yml here since this is a jekyll blog). Finally make the repo work with TravisCI (details will be told later about this).
 
 
 
