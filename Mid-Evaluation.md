@@ -20,3 +20,4 @@ Once the write-up is complete, post the url of the link in the following format 
 --------------------------------
 
 ## Mid-Evaluation Write-Up
+[Amartya Ranjan Saikia](https://github.com/SKKSaikia/Code-Sleep-Python/wiki/Kwoc-Midterm-Evaluation)
