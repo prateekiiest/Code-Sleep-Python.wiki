@@ -14,11 +14,11 @@ And the Mozilla Global Sprint , popularly known as the **`mozsprint`** aims to m
 ### How you can help this project
 
 * By providing code :coffee: 
-* By providing documentation
-* By providing content (images or gifs for docs)
-* By promoting (blogging and sharing the project through medium or on twitter)
-* By creating a small team of individuals and working together to solve an issue 
-* And lastly you may raise funds for the project so that we can make more beneficial tools for an software friendly environment.
+* By providing documentation :page_facing_up: 
+* By providing content (images or gifs for docs) :framed_picture: 
+* By promoting (blogging and sharing the project through medium or on twitter) 
+* By creating a small team of individuals and working together to solve an issue :dancing_men: 
+* And lastly you may raise funds for the project so that we can make more beneficial tools for an software friendly environment. :money_with_wings: 
 
 #### Long-term Projects that need to be incorporated here (Not necessarily to be done within the hackathon)
 
